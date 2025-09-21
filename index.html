@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DreamHome - Real Estate</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="logo">🏠 DreamHome</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Listings</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to <span>DreamHome</span></h1>
+      <p>Luxury homes, apartments, and villas for sale & rent</p>
+      <a class="btn" href="#listings">Explore Listings →</a>
+    </div>
+  </section>
+
+  <!-- Search -->
+  <section class="search-section">
+    <input type="text" id="search-input" placeholder="Search by location, type, price, etc...">
+  </section>
+
+  <!-- Property Listings -->
+  <section class="listings" id="listings">
+    <h2>🏡 Featured Properties</h2>
+    <div class="property-grid" id="properties-container">
+
+      <!-- Property Card -->
+      <div class="property-card" data-keywords="apartment mumbai 2bhk andheri sea view">
+        <img src="https://images.unsplash.com/photo-1600607687968-c1f0c55f2b1e" alt="Property">
+        <div class="property-info">
+          <h3>2 BHK Sea View Apartment</h3>
+          <p>₹75 Lakh • Andheri West, Mumbai</p>
+          <a href="#" class="btn-sm">View Details</a>
+        </div>
+      </div>
+
+      <div class="property-card" data-keywords="villa bangalore 4bhk whitefield luxury">
+        <img src="https://images.unsplash.com/photo-1599423300746-b62533397364" alt="Property">
+        <div class="property-info">
+          <h3>Luxury Villa with Garden</h3>
+          <p>₹2.5 Cr • Whitefield, Bangalore</p>
+          <a href="#" class="btn-sm">View Details</a>
+        </div>
+      </div>
+
+      <div class="property-card" data-keywords="studio pune 1rk hinjewadi budget flat">
+        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811" alt="Property">
+        <div class="property-info">
+          <h3>Affordable Studio Flat</h3>
+          <p>₹30 Lakh • Hinjewadi, Pune</p>
+          <a href="#" class="btn-sm">View Details</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 DreamHome. Designed with ❤️ for real estate business.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
